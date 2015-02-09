@@ -21,7 +21,7 @@
 **Steps:**
 
 1. Open the Google Chrome Browser
-2. Using Chrome go to: (Fusion Table URL). The browser should display a table with the project's statistical data in it.
+2. Using Chrome go to: https://www.google.com/fusiontables/DataSource?docid=1-zfSmwKdAb5GNy4cCMKNICm9YKIb2HM5R5QkBrOX#. The browser should display a table with the project's statistical data in it.
 
 **Post-condition:** The Google Fusion Table is displayed with the data for the project in it. Make sure the data for all four years is there, and compares to timing of first child's birth.
 
