@@ -1,5 +1,3 @@
-## Test Session Suite 0
-
 **Product Name:** Marriage/Divorce Statistics
 
 **Team Members:** Marc Larson, Anthony Prom, Kirkland Spector
