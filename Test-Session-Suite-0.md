@@ -6,6 +6,7 @@
 1. Visit the github repository: https://github.com/kirklandspector/CS441-Project
 2. Download the project by clicking the “Download ZIP” button in the lower right.
 3. Unzip the file “CS441-Project-master.zip” in a location of your choice, which will be referred to as ~ for the remainder of this test suite.
+4. You must be logged into your UP gmail account!
 
 ### Tests
 **Test Case Number:** Q-0-00
