@@ -24,4 +24,6 @@
 1. Open ~/index.html from the file browser into Google Chrome
 
 **Post-condition:** The webpage that will load will contain a graph that looks similar to the one below. Note that the data might not look as it does in this example causing the contents of the graph to look different. The objective is that the graph loads and is using data from the Google Fusion Table.
+
+![](https://dl.dropboxusercontent.com/u/7261760/Capture.PNG)
 ***
